@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7183719718224401936
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_Name
+      value: GoldenRetriever_Base
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: b095d1af15308254399a11dba16ac101, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8357571565167000323}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 651242417298076286}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2458982137215868765}
+  m_SourcePrefab: {fileID: 100100000, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+--- !u!1 &8030158740587096897 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b1a38030998e0d44aeda9cf083bfaf7, type: 3}
+  m_PrefabInstance: {fileID: 7183719718224401936}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &8357571565167000323
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8030158740587096897}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 0
+--- !u!65 &651242417298076286
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8030158740587096897}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.4, y: 0.65, z: 0.9}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2458982137215868765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8030158740587096897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d44cf2d072e94e4d817d77801f33bdb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DogStateMachine
+  currentState: 0
+  callDogAction:
+    m_Name: CallDog
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: c0586915-c5a1-4cbf-86d1-01c09f64581b
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
+  sitDogAction:
+    m_Name: SitDog
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: 415ab4b7-52ad-4408-875c-9db6307ac292
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
+  playerTarget: {fileID: 0}
+  stopNearPlayerDistance: 1.15
+  leavePlayerDistance: 3
+  staySittingUntilCommand: 1
+  walkSpeed: 0.85
+  fastWalkSpeed: 1.8
+  runSpeed: 3.2
+  speedSmoothRate: 4.5
+  turnSpeed: 150
+  wanderRadius: 5
+  changeDirectionInterval: {x: 2.5, y: 5}
+  modelForwardAngleOffset: 0
+  autoDetectFootOffset: 1
+  groundHeightOffset: 0.33
+  walkDuration: {x: 4, y: 7.5}
+  fastWalkDuration: {x: 2.5, y: 5}
+  runDuration: {x: 1.8, y: 3.5}
